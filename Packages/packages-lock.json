@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.code-philosophy.leanclr": {
+      "version": "https://gitee.com/focus-creative-games/leanclr-unity.git#v1.0.0-rc.1",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "4a9bf9b0ecc1452cf5ca3c2c360a956e5eacc825"
+    },
     "com.unity.2d.animation": {
       "version": "9.2.0",
       "depth": 1,
