@@ -16,7 +16,8 @@ MonoBehaviour:
   leanAOTSettings:
     layoutValidation: 0
     enablePgoProfile: 0
-    ruleFiles: []
+    ruleFiles:
+    - Assets\LeanCLR\aot.xml
     pgoRuleFiles: []
     lazyLoadedAssemblyNames: []
   hotUpdateSettings:
