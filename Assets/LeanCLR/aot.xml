@@ -9,5 +9,7 @@
     - method/@signature: glob on MethodDef.FullName; "*Assert*IsFalse*" then bare IsFalse aot=1 (later wins).
   -->
   <assembly fullname="Assembly-CSharp" aot="1">
+    <!-- <type fullname="FastaRedux" aot="0">
+    </type> -->
   </assembly>
 </aot>
